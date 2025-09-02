@@ -1,0 +1,115 @@
+✅ Key Skills to Include on Resume (Relevant to Job Description)
+🔹 Programming & Scripting
+
+Python (1–3 years hands-on or academic + internship exposure)
+
+Web scraping with Python libraries:
+
+Scrapy
+
+BeautifulSoup
+
+Requests
+
+Selenium / Playwright (mention any hands-on experience)
+
+Bash/Shell scripting (especially from DevOps context)
+
+🔹 Web Scraping & Networking
+
+HTTP methods (GET, POST), headers, cookies, sessions
+
+Network debugging (using tools like Postman, browser dev tools, or Wireshark)
+
+Handling rate limits, session management, and error retries in scraping scripts
+
+🔹 Parsing & Data Extraction
+
+HTML/XML parsing
+
+Using XPath & CSS Selectors
+
+Extracting structured data from dynamic and static websites
+
+🔹 Anti-Bot Evasion (Nice to Have, Mention if Any Exposure)
+
+Rotating proxies & IPs
+
+User-agent rotation / spoofing
+
+Use of headless browsers
+
+CAPTCHA detection & bypass (if done)
+
+🔹 DevOps Tools (Bonus)
+
+Docker (mention if you containerized scrapers)
+
+Git/GitHub (version control)
+
+CI/CD tools (GitHub Actions, Jenkins)
+
+Cloud exposure (AWS, Azure, or GCP) — especially if used for deploying or scaling scraping jobs
+
+🧰 Projects Section Suggestions
+
+If you don’t have formal work experience in web scraping, you must include personal or academic projects that demonstrate your skills. Examples:
+
+E-Commerce Price Tracker
+
+Scraped product listings from Amazon/Flipkart using Scrapy or Requests + BS4
+
+Implemented user-agent rotation & error retries
+
+Deployed using a scheduler on AWS EC2
+
+Real Estate Listing Aggregator
+
+Collected property data from 3+ real estate websites
+
+Used XPath and CSS selectors for structured extraction
+
+Parsed and stored data into PostgreSQL / MongoDB
+
+Job Postings Scraper
+
+Scraped Indeed or LinkedIn using Selenium/Playwright
+
+Handled infinite scrolling & dynamic content
+
+(Make these real or do a quick project to back them up if needed)
+
+📌 How to Phrase It on Resume
+
+Here are some bullet point examples:
+
+Under Projects or Experience:
+
+Developed web scrapers using Scrapy, BeautifulSoup, and Requests to extract structured data from e-commerce and real estate websites.
+
+Implemented session management and header spoofing to bypass basic anti-bot protections.
+
+Utilized Selenium to scrape JavaScript-rendered content and handle dynamic page elements.
+
+Parsed HTML using XPath and CSS selectors, and stored extracted data in JSON/CSV/SQL.
+
+Built CLI tools to automate scraping tasks with configurable parameters (URLs, delay, output format).
+
+Applied proxy rotation and user-agent spoofing for high-volume scraping without IP bans.
+
+Under Skills:
+Python, Web Scraping (Scrapy, Requests, BeautifulSoup, Selenium), HTTP Debugging, XPath, CSS Selectors, Bash, Git, Docker, Proxies, Headless Browsers, HTML Parsing, DevOps Tools (CI/CD), Cloud (AWS basics)
+
+🎓 Education Section
+
+Just list your degree here:
+
+B.E. in Computer Engineering – [Your University Name], [Graduation Year]
+
+🧠 Final Tips
+
+Even if you lack direct work experience in scraping, projects + DevOps exposure can show you’re self-driven and adaptable.
+
+Customize the resume to mirror the keywords in the job description — this helps with ATS (Applicant Tracking Systems).
+
+Make sure your GitHub has at least 1–2 scraping projects (clean and documented) if you're linking it.
